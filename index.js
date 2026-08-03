@@ -11,7 +11,6 @@ app.get('/api/notes', (req, res) => {
   res.json(notes);
 });
 
-// Get a single note
 app.get('/api/notes/:id', (req, res) => {
   const note = notes.find(n => n.id === parseInt(req.params.id));
   if (!note) return res.status(404).json({ error: 'Note not found' });
