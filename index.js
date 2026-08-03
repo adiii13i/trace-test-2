@@ -17,7 +17,6 @@ app.get('/api/notes/:id', (req, res) => {
   res.json(note);
 });
 
-// Create a note
 app.post('/api/notes', (req, res) => {
   const { title, content } = req.body;
   if (!title || !content) {
